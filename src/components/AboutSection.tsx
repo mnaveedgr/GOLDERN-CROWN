@@ -1,6 +1,6 @@
 import { ShieldCheck, Clock, Award, Compass } from 'lucide-react';
 import { motion } from 'motion/react';
-import { COMPANY_INFO } from '../data/roofingData';
+import { assetUrl, COMPANY_INFO } from '../data/roofingData';
 
 const PILLARS = [
   {
@@ -44,7 +44,7 @@ export default function AboutSection() {
           >
             <div className="group rounded-xl overflow-hidden bg-stone-200 border border-stone-200/80 aspect-[4/3] col-span-2">
               <img
-                src="/assets/aistudio/unnamed__3__44e5db68.jpg"
+                src={assetUrl('assets/aistudio/unnamed__3__44e5db68.jpg')}
                 alt="Golden Crown Roofing LTD branded Vauxhall van parked on residential London street"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
@@ -53,7 +53,7 @@ export default function AboutSection() {
 
             <div className="group rounded-xl overflow-hidden bg-stone-200 border border-stone-200/80 aspect-[4/5]">
               <img
-                src="/assets/aistudio/unnamed__19__d58f0ff6.jpg"
+                src={assetUrl('assets/aistudio/unnamed__19__d58f0ff6.jpg')}
                 alt="Golden Crown roofer fitting tiles from secure scaffolding"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"

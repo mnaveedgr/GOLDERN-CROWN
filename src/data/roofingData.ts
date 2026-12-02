@@ -43,10 +43,13 @@ export interface ReviewItem {
   outcome: string;
 }
 
+export const assetUrl = (relativePath: string) =>
+  `${import.meta.env.BASE_URL}${relativePath.replace(/^\/+/, '')}`;
+
 export const COMPANY_INFO = {
   name: 'Golden Crown Roofing LTD',
   shortName: 'Golden Crown Roofing',
-  logo: '/assets/aistudio/LOGO_bffeaeee.jpg',
+  logo: assetUrl('assets/aistudio/LOGO_bffeaeee.jpg'),
   phoneDisplay: '+44 7404 674915',
   phoneHref: 'tel:+447404674915',
   email: 'goldencrownroofingltd-gmail.co.uk',
@@ -75,9 +78,9 @@ export const HERO_SLIDES: HeroSlide[] = [
     location: 'Willesden, London NW10',
     summary:
       'Combined mineral felt crown, milled lead aprons, and hand-fitted clay plain tiles with crisp black half-round guttering.',
-    primaryImage: '/assets/aistudio/unnamed_6cb25de4.jpg',
+    primaryImage: assetUrl('assets/aistudio/unnamed_6cb25de4.jpg'),
     primaryAlt: 'Completed bay dormer pitched and flat roof installation in London NW10',
-    secondaryImage: '/assets/aistudio/unnamed__15__23b60cfd.jpg',
+    secondaryImage: assetUrl('assets/aistudio/unnamed__15__23b60cfd.jpg'),
     secondaryAlt: 'Precision lead valley flashing and flat roof detailing',
   },
   {
@@ -87,9 +90,9 @@ export const HERO_SLIDES: HeroSlide[] = [
     location: 'Acton, West London',
     summary:
       'Complete strip-back, Permavent breathable membrane, graded treated timber battens, and weather-locked concrete roof tiles.',
-    primaryImage: '/assets/aistudio/unnamed__1__dd5319ab.jpg',
+    primaryImage: assetUrl('assets/aistudio/unnamed__1__dd5319ab.jpg'),
     primaryAlt: 'Golden Crown roofers laying brown roof tiles over breathable membrane and battens',
-    secondaryImage: '/assets/aistudio/unnamed__14__6d454346.jpg',
+    secondaryImage: assetUrl('assets/aistudio/unnamed__14__6d454346.jpg'),
     secondaryAlt: 'Steep red clay tile installation on treated battens with full scaffolding',
   },
   {
@@ -99,9 +102,9 @@ export const HERO_SLIDES: HeroSlide[] = [
     location: 'Kensal Rise, London',
     summary:
       'High-tensile SBS elastomeric torch-on membranes paired with traditional lime-cement chimney flaunching and pot resetting.',
-    primaryImage: '/assets/aistudio/unnamed__9__7a5e4959.jpg',
+    primaryImage: assetUrl('assets/aistudio/unnamed__9__7a5e4959.jpg'),
     primaryAlt: 'Torch-on multi-layer flat roofing felt installation on rear extension',
-    secondaryImage: '/assets/aistudio/unnamed__10__954a015b.jpg',
+    secondaryImage: assetUrl('assets/aistudio/unnamed__10__954a015b.jpg'),
     secondaryAlt: 'Restored chimney stack crown with terracotta pots',
   },
   {
@@ -111,9 +114,9 @@ export const HERO_SLIDES: HeroSlide[] = [
     location: 'Greater London & NW10',
     summary:
       'Dedicated commercial vehicles, full HSE-compliant scaffolding wraps, and 24-hour rapid dispatch for emergency roof protection.',
-    primaryImage: '/assets/aistudio/hero_3764deb3.jpg',
+    primaryImage: assetUrl('assets/aistudio/hero_3764deb3.jpg'),
     primaryAlt: 'Golden Crown Roofing LTD wrapped scaffolding on London residential property',
-    secondaryImage: '/assets/aistudio/unnamed__3__44e5db68.jpg',
+    secondaryImage: assetUrl('assets/aistudio/unnamed__3__44e5db68.jpg'),
     secondaryAlt: 'Golden Crown Roofing LTD branded service van on site in London',
   },
 ];
@@ -132,7 +135,7 @@ export const SERVICES: ServiceItem[] = [
       'Permavent breathable felt & graded timber battens',
       'Dry-fix ventilated ridge and verge assemblies',
     ],
-    image: '/assets/aistudio/unnamed__1__dd5319ab.jpg',
+    image: assetUrl('assets/aistudio/unnamed__1__dd5319ab.jpg'),
     imageAlt: 'Roof installation with breathable membrane, battens, and interlocking tiles',
   },
   {
@@ -148,7 +151,7 @@ export const SERVICES: ServiceItem[] = [
       'Broken, slipped, or frost-damaged tile replacement',
       'Valley trough, hip, and abutment restoration',
     ],
-    image: '/assets/aistudio/unnamed__7__9431d4e4.jpg',
+    image: assetUrl('assets/aistudio/unnamed__7__9431d4e4.jpg'),
     imageAlt: 'Natural slate roof repair and lead ridge detail',
   },
   {
@@ -164,7 +167,7 @@ export const SERVICES: ServiceItem[] = [
       'Balcony & terrace waterproof surfacing',
       'Warm-roof insulation & perimeter trim upgrades',
     ],
-    image: '/assets/aistudio/unnamed__9__7a5e4959.jpg',
+    image: assetUrl('assets/aistudio/unnamed__9__7a5e4959.jpg'),
     imageAlt: 'Multi-layer torch-on flat roofing membrane installation',
   },
   {
@@ -180,7 +183,7 @@ export const SERVICES: ServiceItem[] = [
       'Modern breathable felt, batten & tile upgrades',
       'Solar-ready framing & dormer integration',
     ],
-    image: '/assets/aistudio/unnamed__8__340b5bfc.jpg',
+    image: assetUrl('assets/aistudio/unnamed__8__340b5bfc.jpg'),
     imageAlt: 'Completed full roof replacement on London residence',
   },
   {
@@ -196,7 +199,7 @@ export const SERVICES: ServiceItem[] = [
       'Gentle moss clearance & valley unblocking',
       'Ridge tile bedding & mortar repointing',
     ],
-    image: '/assets/aistudio/unnamed__16__07ad6996.jpg',
+    image: assetUrl('assets/aistudio/unnamed__16__07ad6996.jpg'),
     imageAlt: 'Maintained pitched roof ridge line and slate tiles overlooking London',
   },
   {
@@ -212,7 +215,7 @@ export const SERVICES: ServiceItem[] = [
       'Milled lead step flashing & back-gutter aprons',
       'Brickwork repointing & cowl / pot installation',
     ],
-    image: '/assets/aistudio/unnamed__10__954a015b.jpg',
+    image: assetUrl('assets/aistudio/unnamed__10__954a015b.jpg'),
     imageAlt: 'Newly haunched chimney crown and terracotta pots',
   },
   {
@@ -228,7 +231,7 @@ export const SERVICES: ServiceItem[] = [
       'uPVC fascia, vented soffit & bargeboard fitting',
       'Joint resealing, re-levelling & downpipe clearance',
     ],
-    image: '/assets/aistudio/unnamed__13__21c1fde2.jpg',
+    image: assetUrl('assets/aistudio/unnamed__13__21c1fde2.jpg'),
     imageAlt: 'White uPVC soffit, fascia, downlights, and black guttering installation',
   },
 ];
@@ -240,7 +243,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Pitched & Tiling',
     location: 'Willesden, NW10',
     description: 'Mineral flat top integrated cleanly with clay plain tiles, lead flashing, and black guttering.',
-    image: '/assets/aistudio/unnamed_6cb25de4.jpg',
+    image: assetUrl('assets/aistudio/unnamed_6cb25de4.jpg'),
     aspect: 'landscape',
   },
   {
@@ -249,7 +252,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Flat Roofing',
     location: 'Harlesden, NW10',
     description: 'Heavy-duty SBS mineral cap sheet laid over prepared decking with precision edge detailing.',
-    image: '/assets/aistudio/unnamed__9__7a5e4959.jpg',
+    image: assetUrl('assets/aistudio/unnamed__9__7a5e4959.jpg'),
     aspect: 'portrait',
   },
   {
@@ -258,7 +261,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Pitched & Tiling',
     location: 'Acton, W3',
     description: 'Two-person installation laying interlocking concrete tiles over Permavent breathable underlay.',
-    image: '/assets/aistudio/unnamed__1__dd5319ab.jpg',
+    image: assetUrl('assets/aistudio/unnamed__1__dd5319ab.jpg'),
     aspect: 'portrait',
   },
   {
@@ -267,7 +270,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Chimney & Leadwork',
     location: 'Kensal Green, NW10',
     description: 'Smooth weathered cement flaunching securing eight terracotta chimney pots against frost and rain.',
-    image: '/assets/aistudio/unnamed__10__954a015b.jpg',
+    image: assetUrl('assets/aistudio/unnamed__10__954a015b.jpg'),
     aspect: 'landscape',
   },
   {
@@ -276,7 +279,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Fascias & Gutters',
     location: 'Wembley, HA9',
     description: 'Crisp white tongue-and-groove uPVC soffit with recessed LED downlights and black rainwater gutter.',
-    image: '/assets/aistudio/unnamed__13__21c1fde2.jpg',
+    image: assetUrl('assets/aistudio/unnamed__13__21c1fde2.jpg'),
     aspect: 'square',
   },
   {
@@ -285,7 +288,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Chimney & Leadwork',
     location: 'Queen’s Park, NW6',
     description: 'Dressed lead valley gutter and chimney base waterproofing overlooking residential London street.',
-    image: '/assets/aistudio/unnamed__15__23b60cfd.jpg',
+    image: assetUrl('assets/aistudio/unnamed__15__23b60cfd.jpg'),
     aspect: 'landscape',
   },
   {
@@ -294,7 +297,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Pitched & Tiling',
     location: 'Neasden, NW10',
     description: 'Completed hipped bay window roof finished in dark slate-grey concrete tiles.',
-    image: '/assets/aistudio/unnamed__18__b8f445bb.jpg',
+    image: assetUrl('assets/aistudio/unnamed__18__b8f445bb.jpg'),
     aspect: 'portrait',
   },
   {
@@ -303,7 +306,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Flat Roofing',
     location: 'Kilburn, NW6',
     description: 'Non-slip mineral flat roof waterproofing and perimeter upstand flashing for upper terrace.',
-    image: '/assets/aistudio/unnamed__17__a824075c.jpg',
+    image: assetUrl('assets/aistudio/unnamed__17__a824075c.jpg'),
     aspect: 'square',
   },
   {
@@ -312,7 +315,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Pitched & Tiling',
     location: 'Ealing, W5',
     description: 'Dry-verge system, treated battens, and Permavent membrane prepared for red clay tile courses.',
-    image: '/assets/aistudio/unnamed__14__6d454346.jpg',
+    image: assetUrl('assets/aistudio/unnamed__14__6d454346.jpg'),
     aspect: 'portrait',
   },
   {
@@ -321,7 +324,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Chimney & Leadwork',
     location: 'Cricklewood, NW2',
     description: 'Vertical clay tile-hanging and dressed lead cheek flashing around loft dormer window.',
-    image: '/assets/aistudio/unnamed__6__b94b9b4b.jpg',
+    image: assetUrl('assets/aistudio/unnamed__6__b94b9b4b.jpg'),
     aspect: 'portrait',
   },
   {
@@ -330,7 +333,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Pitched & Tiling',
     location: 'Harrow, HA1',
     description: 'Re-tiled red pitched hip roof with mortared ridge line and integrated solar panel array.',
-    image: '/assets/aistudio/unnamed__12__4ce19931.jpg',
+    image: assetUrl('assets/aistudio/unnamed__12__4ce19931.jpg'),
     aspect: 'portrait',
   },
   {
@@ -339,7 +342,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Pitched & Tiling',
     location: 'Perivale, UB6',
     description: 'Complete front elevation re-tile with dark slate-grey profile tiles and matching dry-fix hips.',
-    image: '/assets/aistudio/unnamed__8__340b5bfc.jpg',
+    image: assetUrl('assets/aistudio/unnamed__8__340b5bfc.jpg'),
     aspect: 'portrait',
   },
   {
@@ -348,7 +351,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Chimney & Leadwork',
     location: 'Maida Vale, W9',
     description: 'Traditional Welsh-style slate roof finished with dressed lead roll ridge detail.',
-    image: '/assets/aistudio/unnamed__7__9431d4e4.jpg',
+    image: assetUrl('assets/aistudio/unnamed__7__9431d4e4.jpg'),
     aspect: 'portrait',
   },
   {
@@ -357,7 +360,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Pitched & Tiling',
     location: 'Chiswick, W4',
     description: 'Precision batten gauging and breathable underlay on steep traditional clay tile roof.',
-    image: '/assets/aistudio/unnamed__11__7e9b71e4.jpg',
+    image: assetUrl('assets/aistudio/unnamed__11__7e9b71e4.jpg'),
     aspect: 'portrait',
   },
   {
@@ -366,7 +369,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Chimney & Leadwork',
     location: 'Shepherd’s Bush, W12',
     description: 'Clean lead cheek and apron flashing tying new dormer roof into existing terracotta tiles.',
-    image: '/assets/aistudio/unnamed__5__ec8d1f6d.jpg',
+    image: assetUrl('assets/aistudio/unnamed__5__ec8d1f6d.jpg'),
     aspect: 'portrait',
   },
   {
@@ -375,7 +378,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Pitched & Tiling',
     location: 'Golders Green, NW11',
     description: 'Coordinated Golden Crown Roofing crew working safely from perimeter scaffolding.',
-    image: '/assets/aistudio/unnamed__4__79f4e653.jpg',
+    image: assetUrl('assets/aistudio/unnamed__4__79f4e653.jpg'),
     aspect: 'portrait',
   },
 ];
